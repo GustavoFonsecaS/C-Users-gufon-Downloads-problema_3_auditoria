@@ -1,7 +1,7 @@
 # ============================================================
-#  Nombre del estudiante : [Tu Nombre Aquí]
-#  Grupo                 : [Tu Grupo UNAD]
-#  Programa              : Ingeniería de Sistemas
+#  Nombre del estudiante : [Freddy Gustavo Fonseca]
+#  Grupo                 : [440]
+#  Programa              : Ingeniería Industrial
 #  Código Fuente         : Autoría propia
 #  Temática              : Arreglos (Matrices) y Funciones
 #  Problema 3            : Auditoría de Inventario - Reabastecimiento
